@@ -1,0 +1,2 @@
+basic-administration-permissions /etc/sudoers.d/
+basic-administration.php /usr/src/apache-basic-administration/

@@ -1,0 +1,19 @@
+Source: libapache2-mod-basic-administration
+Maintainer: carrvo <carrvo@gmail.com>
+Section: httpd
+Priority: optional
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13),
+    apache2-api-20120211,
+    apache2-dev,
+    dh-apache2
+Homepage: https://github.com/carrvo/apache-basic-administration
+Vcs-Browser: https://github.com/carrvo/apache-basic-administration
+Vcs-Git: https://github.com/carrvo/apache-basic-administration
+
+Package: libapache2-mod-basic-administration
+Architecture: all
+Depends: ${misc:Depends}, php
+Homepage: https://github.com/carrvo/apache-basic-administration
+Description: For remotely and conveniently running some
+  basic routine administration commands.

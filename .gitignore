@@ -1,0 +1,11 @@
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/libapache2-mod-basic-administration.debhelper.log
+debian/libapache2-mod-basic-administration.postinst.debhelper
+debian/libapache2-mod-basic-administration.postrm.debhelper
+debian/libapache2-mod-basic-administration.prerm.debhelper
+debian/libapache2-mod-basic-administration.substvars
+debian/libapache2-mod-basic-administration/
+package/
+

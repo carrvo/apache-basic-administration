@@ -1,0 +1,11 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Source: https://github.com/carrvo/apache-basic-administration
+Upstream-Name: libapache2-mod-basic-administration
+Upstream-Contact: carrvo <carrvo@gmail.com>
+
+Files:
+ *
+Copyright: 2025 carrvo
+License: TBD
+    .
+    To Be Determined
