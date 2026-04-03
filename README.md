@@ -3,6 +3,11 @@
 For remotely and conveniently running some
 basic routine administration commands.
 
+## Security
+
+This requires the use of a `sudoers` file to grant administrative permissions.
+See `visudo` for the ability to modify this configuration.
+
 ## Commands
 - `apt update`
 - `apt upgrade -y`

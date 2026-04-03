@@ -1,1 +1,1 @@
-www-data NOPASSWD: /usr/bin/apt update,/usr/bin/apt upgrade -y,/usr/sbin/update-grub "",/usr/bin/do-release-upgrade "",/usr/sbin/reboot --reboot,/usr/bin/systemctl --reboot
+www-data ALL = NOPASSWD: /usr/bin/apt update,/usr/bin/apt upgrade -y,/usr/sbin/update-grub "",/usr/bin/do-release-upgrade "",/usr/sbin/reboot --reboot,/usr/bin/systemctl --reboot
